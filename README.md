@@ -1,0 +1,1 @@
+# hambam_HMAC_HEAD
